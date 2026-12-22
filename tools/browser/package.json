@@ -4,6 +4,6 @@
   "description": "Development-only browser verification; not shipped with Kalipso.",
   "devDependencies": {
     "axe-core": "4.14.0",
-    "playwright": "1.65.0"
+    "playwright": "1.66.1"
   }
 }
